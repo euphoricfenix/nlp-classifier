@@ -1,0 +1,137 @@
+[
+  {
+    "text": "Payment failed during checkout",
+    "predicted_label": "Billing",
+    "confidence": {
+      "Billing": 0.95,
+      "Technical": 0.02,
+      "Other": 0.03
+    }
+  },
+  {
+    "text": "App crashes when opening settings",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.01,
+      "Technical": 0.96,
+      "Other": 0.03
+    }
+  },
+  {
+    "text": "How to update my subscription plan?",
+    "predicted_label": "Other",
+    "confidence": {
+      "Billing": 0.04,
+      "Technical": 0.02,
+      "Other": 0.94
+    }
+  },
+  {
+    "text": "Server connection error",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.03,
+      "Technical": 0.95,
+      "Other": 0.02
+    }
+  },
+  {
+    "text": "Incorrect billing amount",
+    "predicted_label": "Billing",
+    "confidence": {
+      "Billing": 0.93,
+      "Technical": 0.03,
+      "Other": 0.04
+    }
+  },
+  {
+    "text": "Cannot login to my account",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.02,
+      "Technical": 0.94,
+      "Other": 0.04
+    }
+  },
+  {
+    "text": "How to change my email address?",
+    "predicted_label": "Other",
+    "confidence": {
+      "Billing": 0.01,
+      "Technical": 0.03,
+      "Other": 0.96
+    }
+  },
+  {
+    "text": "Database synchronization issues",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.02,
+      "Technical": 0.97,
+      "Other": 0.01
+    }
+  },
+  {
+    "text": "Refund request for cancelled service",
+    "predicted_label": "Billing",
+    "confidence": {
+      "Billing": 0.98,
+      "Technical": 0.01,
+      "Other": 0.01
+    }
+  },
+  {
+    "text": "Feature not working properly",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.01,
+      "Technical": 0.92,
+      "Other": 0.07
+    }
+  },
+  {
+    "text": "Account settings help",
+    "predicted_label": "Other",
+    "confidence": {
+      "Billing": 0.02,
+      "Technical": 0.05,
+      "Other": 0.93
+    }
+  },
+  {
+    "text": "Website loading slowly",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.01,
+      "Technical": 0.97,
+      "Other": 0.02
+    }
+  },
+  {
+    "text": "Subscription auto-renewal issue",
+    "predicted_label": "Billing",
+    "confidence": {
+      "Billing": 0.96,
+      "Technical": 0.02,
+      "Other": 0.02
+    }
+  },
+  {
+    "text": "Error message appearing constantly",
+    "predicted_label": "Technical",
+    "confidence": {
+      "Billing": 0.01,
+      "Technical": 0.95,
+      "Other": 0.04
+    }
+  },
+  {
+    "text": "General product information needed",
+    "predicted_label": "Other",
+    "confidence": {
+      "Billing": 0.02,
+      "Technical": 0.01,
+      "Other": 0.97
+    }
+  }
+]
